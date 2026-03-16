@@ -1,26 +1,55 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --primary: #00b8ff;
+  --muted: #a0a7ae;
+  --heading: #2b3137;
+  --subheading: #767d84;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-primary: var(--primary);
+  --color-muted: var(--muted);
+  --color-heading: var(--heading);
+  --color-subheading: var(--subheading);
+  --font-sans: 'acumin-pro', sans-serif;
 }
-
+/* 
 @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
   }
-}
+} */
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'acumin-pro', sans-serif;
+}
+
+@utility text-fluid-xs {
+  font-size: clamp(0.6875rem, 0.65rem + 0.19vw, 0.8125rem);
+}
+@utility text-fluid-sm {
+  font-size: clamp(0.8125rem, 0.77rem + 0.22vw, 0.9375rem);
+}
+@utility text-fluid-base {
+  font-size: clamp(0.875rem, 0.84rem + 0.18vw, 1rem);
+}
+@utility text-fluid-lg {
+  font-size: clamp(1rem, 0.95rem + 0.27vw, 1.125rem);
+}
+@utility text-fluid-xl {
+  font-size: clamp(1.125rem, 1.05rem + 0.38vw, 1.375rem);
+}
+@utility text-fluid-2xl {
+  font-size: clamp(1.25rem, 0.965rem + 1.43vw, 2.25rem);
+}
+@utility text-fluid-display {
+  font-size: clamp(1.75rem, 1.25rem + 2.5vw, 3.5rem);
 }
